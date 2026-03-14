@@ -1,0 +1,12 @@
+{
+  "domain": "zeptrion",
+  "name": "Zeptrion",
+  "version": "2.0.0",
+  "codeowners": ["@footprintsonthemoon"],
+  "config_flow": true,
+  "documentation": "https://github.com/footprintsonthemoon/zeptrion_python",
+  "iot_class": "local_polling",
+  "requirements": ["pyzeptrion==2.0.1"],
+  "loggers": ["pyzeptrion"],
+  "zeroconf": ["_zapp._tcp.local."]
+}

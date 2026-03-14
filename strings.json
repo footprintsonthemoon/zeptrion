@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Zeptrion",
+        "description": "Enter the IP address of your Zeptrion device.",
+        "data": {
+          "host": "IP Address"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "Discovered Zeptrion device",
+        "description": "Do you want to add the Zeptrion device at {host}?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the Zeptrion device. Check the IP address and network.",
+      "no_devices_found": "No active channels found on this device.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This Zeptrion device is already configured.",
+      "cannot_connect": "Unable to connect to the discovered device."
+    }
+  }
+}
