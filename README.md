@@ -4,6 +4,10 @@
 ![HA Version](https://img.shields.io/badge/HA-2024.1%2B-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
+<p align="center">
+  <img src="assets/hero.png" alt="Zeptrion Home Assistant Integration" width="100%">
+</p>
+
 A Home Assistant custom integration for **Zeptrion Wi-Fi** devices made by [Feller AG](https://www.feller.ch) (Schneider Electric). Supports lights (on/off and dimmable) and covers (blinds/shutters).
 
 For the implementation, I used the API documentation provided by Feller AG. Unfortunately, this documentation has been discontinued since March 2025.
